@@ -1,0 +1,29 @@
+#panel1-header{
+    border: none;
+}
+header{
+    width: 100%;
+    display: flex;
+}
+
+@media (max-width:549px) {
+
+    .desktop-header-buttons{
+       visibility:collapse;
+    }
+    .mobile-accordion{
+        visibility: visible;
+    }
+    
+}
+
+
+@media (min-width:550px) {
+    
+    .desktop-header-buttons{
+        display: visible;
+    }
+    .mobile-accordion{
+        visibility: collapse;
+    }
+}
